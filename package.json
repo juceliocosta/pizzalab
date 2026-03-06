@@ -1,0 +1,25 @@
+{
+  "name": "pizzalab",
+  "version": "1.0.0",
+  "description": "estrutura base do sistema, utilizando dados estáticos para as primeiras rotas.",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node --watch server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/juceliocosta/pizzalab.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/juceliocosta/pizzalab/issues"
+  },
+  "homepage": "https://github.com/juceliocosta/pizzalab#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}

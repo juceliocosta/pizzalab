@@ -12,9 +12,9 @@
 
 ### 2️⃣ Configurar o ambiente de desenvolvimento
 
-- [ ] Instalar dependências do framework back-end escolhido (Django, Node.js com Express, etc.).
+- [x] Instalar dependências do framework back-end escolhido (Django, Node.js com Express, etc.).
 
-- [ ] Configurar um ambiente virtual ou gerenciador de pacotes (venv/Pip no Python, npm/yarn no Node.js).
+- [x] Configurar um ambiente virtual ou gerenciador de pacotes (venv/Pip no Python, npm/yarn no Node.js).
 Criar um servidor básico para rodar o projeto localmente.
 
 ### - 3️⃣ Criar a estrutura inicial do sistema
