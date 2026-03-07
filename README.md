@@ -21,7 +21,7 @@ Criar um servidor básico para rodar o projeto localmente.
 
 **Definir a organização das pastas do projeto** (seguir padrões do framework escolhido).
 
-- [ ] Criar rotas básicas retornando dados estáticos (sem banco de dados ainda), por exemplo:
+- [x] Criar rotas básicas retornando dados estáticos (sem banco de dados ainda), por exemplo:
 
 - **Para a biblioteca**: Lista fixa de livros 📚
 

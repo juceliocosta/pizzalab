@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "nome": "Margherita",
+    "ingredientes": ["molho de tomate", "muçarela", "manjericão"],
+    "tamanhos": [
+      { "tamanho": "Pequena", "preco": 24.9 },
+      { "tamanho": "Média", "preco": 29.9 },
+      { "tamanho": "Grande", "preco": 36.9 }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": 2,
+    "nome": "Calabresa",
+    "ingredientes": ["molho de tomate", "muçarela", "calabresa", "cebola"],
+    "tamanhos": [
+      { "tamanho": "Pequena", "preco": 25.9 },
+      { "tamanho": "Média", "preco": 32.9 },
+      { "tamanho": "Grande", "preco": 39.9 }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": 3,
+    "nome": "Quatro Queijos",
+    "ingredientes": ["muçarela", "gorgonzola", "parmesão", "catupiry"],
+    "tamanhos": [
+      { "tamanho": "Pequena", "preco": 27.9 },
+      { "tamanho": "Média", "preco": 34.9 },
+      { "tamanho": "Grande", "preco": 41.9 }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": 4,
+    "nome": "Frango com Catupiry",
+    "ingredientes": ["molho de tomate", "frango desfiado", "catupiry", "muçarela"],
+    "tamanhos": [
+      { "tamanho": "Pequena", "preco": 26.9 },
+      { "tamanho": "Média", "preco": 33.9 },
+      { "tamanho": "Grande", "preco": 40.9 }
+    ],
+    "disponivel": false
+  },
+  {
+    "id": 5,
+    "nome": "Portuguesa",
+    "ingredientes": ["molho de tomate", "muçarela", "presunto", "ovo", "cebola", "azeitona"],
+    "tamanhos": [
+      { "tamanho": "Pequena", "preco": 26.5 },
+      { "tamanho": "Média", "preco": 33.5 },
+      { "tamanho": "Grande", "preco": 40.5 }
+    ],
+    "disponivel": true
+  },
+  {
+    "id": 6,
+    "nome": "Vegetariana",
+    "ingredientes": ["molho de tomate", "muçarela", "tomate", "milho", "pimentão", "cebola", "azeitona"],
+    "tamanhos": [
+      { "tamanho": "Pequena", "preco": 25.5 },
+      { "tamanho": "Média", "preco": 31.5 },
+      { "tamanho": "Grande", "preco": 38.5 }
+    ],
+    "disponivel": true
+  }
+]
