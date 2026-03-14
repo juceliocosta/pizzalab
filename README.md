@@ -31,9 +31,9 @@ Criar um servidor básico para rodar o projeto localmente.
 
 ### 4️⃣ Testar as rotas iniciais
 
-- [ ] Testar as respostas no navegador ou usando ferramentas como **Postman** ou **Insomnia**.
+- [x] Testar as respostas no navegador ou usando ferramentas como **Postman** ou **Insomnia**.
 
-- [ ] Retornar os dados no formato JSON, simulando a futura API.
+- [x] Retornar os dados no formato JSON, simulando a futura API.
 
 ## 📂 Entregas da Unidade 1
 
@@ -61,4 +61,4 @@ Criar um servidor básico para rodar o projeto localmente.
 
 ### 🔹 3️⃣ Testes das rotas:
 
-- **Prints das requisições feitas no Postman** ou outra ferramenta similar.
+- [x] **Prints das requisições feitas no Postman** ou outra ferramenta similar.
